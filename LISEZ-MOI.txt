@@ -1,5 +1,7 @@
-AeroCentrix V3.3
+AeroCentrix V3.46
 
 Décompressez cette archive et transférez tous ses fichiers dans le même répertoire de votre hébergement. Ouvrez index.html depuis votre adresse Internet. Utilisez HTTPS pour le fonctionnement hors connexion après le premier chargement.
 
 Le panneau des variables laisse le bouton de sortie du plein écran dégagé.
+
+Sur le dessin, appuyez une première fois pour activer le déplacement et le zoom. Les balances restent sous le type de train. Dans le lest de correction, les intitulés bleus identifient les résultats calculés. Les valeurs en mm et en g sont arrondies à l’écran, avec la précision conservée pour les calculs.
