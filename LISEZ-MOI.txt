@@ -1,4 +1,4 @@
-AeroCentrix V3.49
+AeroCentrix V3.50
 
 Décompressez cette archive et transférez tous ses fichiers dans le même répertoire de votre hébergement. Ouvrez index.html depuis votre adresse Internet. Utilisez HTTPS pour le fonctionnement hors connexion après le premier chargement.
 
@@ -7,5 +7,5 @@ Le panneau des variables laisse le bouton de sortie du plein écran dégagé.
 Sur le dessin, appuyez une première fois pour activer le déplacement et le zoom. Les balances restent sous le type de train. Dans le lest de correction, les intitulés bleus identifient les résultats calculés. Les valeurs en mm et en g sont arrondies à l’écran, avec la précision conservée pour les calculs.
 
 Le résultat principal du centrage est également affiché au millimètre entier. Dans le menu, « Afficher les décimales » rétablit l’affichage décimal des dimensions et des résultats concernés.
-Le menu s’ouvre en plein écran. La flèche de retour ramène à la feuille de calcul.
+La roue dentée à huit dents ouvre le menu en plein écran. La flèche de retour sans cadre ramène à la feuille de calcul.
 Les modes tactiles se choisissent depuis le bouton sur le dessin.
