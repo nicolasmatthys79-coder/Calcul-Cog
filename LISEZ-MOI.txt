@@ -1,4 +1,4 @@
-AeroCentrix V3.52
+AeroCentrix V3.53
 
 Décompressez cette archive et transférez tous ses fichiers dans le même répertoire de votre hébergement. Ouvrez index.html depuis votre adresse Internet. Utilisez HTTPS pour le fonctionnement hors connexion après le premier chargement.
 
